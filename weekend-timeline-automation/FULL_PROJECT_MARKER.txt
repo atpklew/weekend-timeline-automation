@@ -1,0 +1,4 @@
+Complete runnable Weekend Timeline Automation V40.5 project.
+Start with RUN_THIS.bat.
+Warning acknowledgment is comment-free.
+Browser tab title: Weekend Timeline.

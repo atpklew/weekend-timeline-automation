@@ -1,0 +1,18 @@
+[project]
+name = "weekend-timeline-automation"
+version = "0.40.5"
+description = "Production release-first Weekend Timeline planning, review, validation, finalization, and history workflow"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["src/weekend_timeline"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = false

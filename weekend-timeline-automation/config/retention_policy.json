@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "review_draft_days": 90,
+  "failed_run_days": 30,
+  "final_artifacts": "corporate_records_policy",
+  "superseded_artifacts": "retain_for_audit"
+}

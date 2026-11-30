@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekend Timeline</title>
+  <link rel="stylesheet" href="/assets/app.css?v=0.40.5">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand" aria-label="Weekend Timeline home">
+      <img class="brand-logo" src="/assets/atpco-logo.png" alt="ATPCO">
+      <div><strong>Weekend Timeline</strong></div>
+    </div>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <button id="nav-build" class="nav-link active">Build timeline</button>
+      <button id="nav-history" class="nav-link">Previous timelines</button>
+    </nav>
+    <div id="connection-badge" class="connection-badge"><span class="dot"></span><span>Checking ServiceNow</span></div>
+  </header>
+
+  <main class="workspace">
+    <section id="build-view" class="view active">
+      <div class="page-heading">
+        <p class="eyebrow">Saturday outage planning</p>
+        <h1>Build the Weekend Timeline</h1>
+        <p>Confirm the Production on-cycle release, review automatic placements, validate the draft, and download the final Excel file.</p>
+      </div>
+
+      <ol id="stepper" class="stepper" aria-label="Timeline workflow">
+        <li class="active" data-step="1"><span>1</span><div><strong>Select release</strong><small>Confirm the on-cycle RLSE</small></div></li>
+        <li data-step="2"><span>2</span><div><strong>Review current timeline</strong><small>Check updates and exceptions</small></div></li>
+        <li data-step="3"><span>3</span><div><strong>Confirm automation</strong><small>See how every CHG is represented</small></div></li>
+        <li data-step="4"><span>4</span><div><strong>Review draft</strong><small>Validate schedule and issues</small></div></li>
+        <li data-step="5"><span>5</span><div><strong>Download Excel</strong><small>Open the final timeline</small></div></li>
+      </ol>
+
+      <div id="release-context" class="release-context hidden" aria-live="polite"></div>
+
+      <section id="step-1" class="panel step-panel active" aria-labelledby="step1-title">
+        <div class="panel-heading">
+          <div><p class="eyebrow">Step 1</p><h2 id="step1-title">Select the on-cycle release</h2><p>Choose the confirmed Production RLSE shown in ServiceNow FSR. The Saturday date and related Change Requests are loaded from ServiceNow.</p></div>
+        </div>
+        <div id="connection-panel" class="connection-panel" aria-live="polite">
+          <div><span class="connection-kicker">ServiceNow connection</span><strong id="connection-title">Checking configuration…</strong><small id="connection-detail">The application is confirming whether the release and change tables are readable.</small></div>
+          <div class="connection-actions"><button id="refresh-connection" class="button secondary" type="button">Refresh connection</button></div>
+        </div>
+
+        <div class="source-mode-card production-source-card">
+          <div class="source-mode-copy"><span class="connection-kicker">Authoritative source</span><strong>Production On-Cycle release</strong><small>The selected <code>rm_release</code> record and <code>change_request.u_confirmed_release</code> relationship define the release scope.</small></div>
+          <span class="status-chip ready">Read only</span>
+        </div>
+
+        <details class="testing-sources">
+          <summary>Testing and recovery sources</summary>
+          <p>Use these only for controlled validation when the Production release source is unavailable.</p>
+          <div class="segmented source-mode-switch" id="source-mode-switch" role="group" aria-label="Timeline source mode">
+            <button type="button" data-source-mode="release" class="active">On-cycle release</button>
+            <button type="button" data-source-mode="recent_releases">Browse recent releases</button>
+            <button type="button" data-source-mode="historical_week">Historical week</button>
+          </div>
+        </details>
+
+        <div class="shared-profile-row">
+          <label class="field"><span>Weekend profile</span><select id="profile-select" aria-describedby="profile-help"></select><small id="profile-help">The release changes suggest an operational structure. Review the recommendation after checking the source.</small></label>
+          <div id="profile-recommendation" class="profile-recommendation hidden" aria-live="polite"></div>
+        </div>
+
+        <div id="release-source-fields" class="source-fields">
+          <form id="release-form" class="release-form release-form-v391">
+            <label class="field grow"><span>Available Production on-cycle releases</span><div class="input-action"><select id="available-release-select"><option value="">Load releases from ServiceNow</option></select><button id="refresh-releases" class="button secondary" type="button">Refresh list</button></div><small id="release-list-help">The list comes from the authenticated Production ServiceNow instance.</small></label>
+            <label class="field grow"><span>Or enter the exact RLSE number</span><div class="input-action"><input id="release-number" autocomplete="off" placeholder="RLSE0012658"><button class="button primary" type="submit">Check release</button></div><small>The release is searched only in the authenticated Production instance.</small></label>
+          </form>
+        </div>
+        <div id="recent-release-fields" class="source-fields hidden">
+          <div class="direct-source-card">
+            <div><span class="connection-kicker">Direct ServiceNow source</span><strong>Browse releases on and after last week</strong><small>This controlled fallback queries <code>rm_release</code> directly and is not the primary Production workflow.</small></div>
+            <span class="status-chip warning">Testing source</span>
+          </div>
+          <form id="recent-release-form" class="recent-release-form">
+            <label class="field"><span>Release type</span><select id="recent-release-cycle"><option value="on_cycle" selected>On-cycle releases</option><option value="all">All releases</option><option value="off_cycle">Off-cycle releases</option></select><small>On-cycle is recommended for Weekend Timeline testing.</small></label>
+            <button id="load-recent-releases" class="button primary" type="submit">Load recent releases</button>
+          </form>
+          <div id="recent-release-result"></div>
+        </div>
+
+        <div id="historical-week-fields" class="source-fields hidden">
+          <form id="week-form" class="release-form release-form-v391">
+            <label class="field grow"><span>Saturday timeline date</span><div class="input-action"><input id="weekend-date" type="date" required><button class="button primary" type="submit">Check week</button></div><small>The app pulls ServiceNow records submitted Sunday through Friday for this Saturday timeline.</small></label>
+            <label class="check-row"><input id="include-saturday-late" type="checkbox"><span>Include late Saturday requests</span></label>
+          </form>
+        </div>
+
+        <div id="release-result"></div>
+      </section>
+
+      <section id="step-2" class="panel step-panel" aria-labelledby="step2-title">
+        <div class="panel-heading spread"><div><p class="eyebrow">Step 2</p><h2 id="step2-title">Review the current timeline</h2><p>The app has already evaluated every release CHG, placed or grouped it, and built the working timeline. Review only the exceptions and recent updates.</p></div><button id="refresh-release" class="button secondary">Check for updates</button></div>
+        <div id="update-summary" class="update-summary hidden" aria-live="polite"></div>
+        <div id="change-stats" class="stat-grid"></div>
+        <div class="toolbar"><div class="segmented" id="change-filters"><button data-filter="exceptions" class="active">Needs review</button><button data-filter="updates">New / updated</button><button data-filter="attention">Attention flags</button><button data-filter="auto">Auto-placed</button><button data-filter="all">All CHGs</button></div><input id="change-search" class="search" placeholder="Search CHG, application, team, or summary" aria-label="Search release changes"></div>
+        <div class="table-wrap"><table><thead><tr><th>Change</th><th>Target CI</th><th>Summary</th><th>Automatic placement</th><th>Confidence</th><th>Attention</th><th>Source update</th></tr></thead><tbody id="changes-body"></tbody></table></div>
+        <details class="timeline-preview-card" open>
+          <summary><span>Current timeline preview</span><small>Review the schedule as it currently stands</small></summary>
+          <div class="table-wrap compact-timeline"><table><thead><tr><th>ID</th><th>Start</th><th>Finish</th><th>Task</th><th>Group</th><th>Pred</th><th>Status</th></tr></thead><tbody id="step2-timeline-body"></tbody></table></div>
+        </details>
+        <div class="panel-actions"><button class="button ghost" data-back="1">Back</button><div id="step2-next-note" class="action-note"></div><button id="continue-summary" class="button primary">Continue to automation summary</button></div>
+      </section>
+
+      <section id="step-3" class="panel step-panel" aria-labelledby="step3-title">
+        <div class="panel-heading"><div><p class="eyebrow">Step 3</p><h2 id="step3-title">Confirm the automated draft</h2><p>Every CHG attached to the confirmed release is represented unless a reviewer intentionally excludes it.</p></div></div>
+        <div id="build-summary"></div>
+        <div class="two-column"><div><h3>Included in this draft</h3><div id="included-list" class="list-card"></div></div><div><h3>Manual exclusions</h3><div id="excluded-list" class="list-card"></div></div></div>
+        <label id="exclusion-ack-wrap" class="acknowledgement hidden"><input id="exclusion-ack" type="checkbox"><span>I understand that the listed CHGs were manually excluded from this working draft.</span></label>
+        <div class="panel-actions"><button class="button ghost" data-back="2">Back to review changes</button><button id="build-timeline" class="button primary">Build timeline</button></div>
+      </section>
+
+      <section id="step-4" class="panel step-panel" aria-labelledby="step4-title">
+        <div class="panel-heading spread"><div><p class="eyebrow">Step 4</p><h2 id="step4-title">Review the timeline draft</h2><p>Resolve blocking issues and review warnings inline before finalizing. Informational context needs no acknowledgement.</p></div><button id="download-review" class="button secondary">Download review draft</button></div>
+        <div id="draft-stats" class="stat-grid"></div>
+        <div class="draft-layout">
+          <div><div class="toolbar"><div class="segmented" id="timeline-filters"><button data-filter="all" class="active">All rows</button><button data-filter="issues">Issues only</button><button data-filter="change">Change-backed</button></div><input id="timeline-search" class="search" placeholder="Search timeline"></div><div class="table-wrap tall"><table><thead><tr><th>ID</th><th>Start</th><th>Finish</th><th>Duration</th><th>Task</th><th>Group</th><th>Pred</th><th>Status</th></tr></thead><tbody id="timeline-body"></tbody></table></div></div>
+          <aside class="issue-panel" aria-label="Draft review"><div class="issue-tabs"><button class="active" data-severity="open">Open</button><button data-severity="blocking">Blocking</button><button data-severity="warning">Warnings</button><button data-severity="information">Context</button></div><div id="issue-list"></div></aside>
+        </div>
+        <div class="panel-actions"><button class="button ghost" data-back="3">Back to inclusion</button><div id="validation-message" class="action-note"></div><button id="validate-final" class="button primary">Validate final draft</button></div>
+      </section>
+
+      <section id="step-5" class="panel step-panel" aria-labelledby="step5-title">
+        <div class="completion-mark" aria-hidden="true">✓</div>
+        <div class="completion-copy"><p class="eyebrow">Step 5</p><h2 id="step5-title">Weekend Timeline ready</h2><p>The final Excel file has passed validation and is ready to download.</p></div>
+        <div id="final-summary" class="final-summary"></div>
+        <div class="completion-actions"><button id="download-final" class="button primary large">Download final Excel</button><button id="open-history" class="button secondary large">Open in previous timelines</button></div>
+      </section>
+    </section>
+
+    <section id="history-view" class="view">
+      <div class="page-heading compact"><p class="eyebrow">Archive</p><h1>Previous timelines</h1><p>Find, review, and download finalized Weekend Timelines.</p></div>
+      <section class="panel">
+        <div class="history-toolbar"><input id="history-search" class="search" placeholder="Search date, RLSE, or filename"><select id="history-status"><option value="final">Final timelines</option><option value="superseded">Superseded</option><option value="imported_historical_final">Imported historical finals</option><option value="">All records</option></select><button id="refresh-history" class="button secondary">Refresh</button></div>
+        <div class="table-wrap"><table><thead><tr><th>Saturday</th><th>Release</th><th>Status</th><th>Revision</th><th>Profile</th><th>Finalized by</th><th>Actions</th></tr></thead><tbody id="history-body"></tbody></table></div>
+        <div id="history-empty" class="empty-state hidden"><h3>No previous timelines found</h3><p>Finalized timelines will appear here automatically.</p></div>
+      </section>
+    </section>
+  </main>
+
+  <div id="drawer-backdrop" class="backdrop hidden"></div>
+  <aside id="detail-drawer" class="drawer" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow" id="drawer-eyebrow">Details</p><h2 id="drawer-title">Item details</h2></div><button id="close-drawer" class="icon-button" aria-label="Close details">×</button></div><div id="drawer-content" class="drawer-content"></div></aside>
+  <div id="toast-region" class="toast-region" aria-live="polite"></div>
+
+  <script src="/assets/app.js?v=0.40.5" defer></script>
+</body>
+</html>

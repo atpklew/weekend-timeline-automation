@@ -1,0 +1,29 @@
+{
+  "timezone": "America/New_York",
+  "freeze_weekday": 2,
+  "freeze_hour": 14,
+  "freeze_minute": 0,
+  "required_fields": [
+    "implementation_plan",
+    "backout_plan",
+    "assignment_group",
+    "planned_start",
+    "planned_end",
+    "dependencies",
+    "approval"
+  ],
+  "approved_values": [
+    "approved",
+    "complete",
+    "completed",
+    "authorized",
+    "closed complete"
+  ],
+  "emergency_values": [
+    "emergency",
+    "expedited emergency"
+  ],
+  "historical_enforcement": "advisory",
+  "policy_version": "2026.10.2",
+  "timeline_inclusion_policy": "confirmed_release_membership"
+}

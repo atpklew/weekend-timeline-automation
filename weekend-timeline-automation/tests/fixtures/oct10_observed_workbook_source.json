@@ -1,0 +1,930 @@
+{
+  "provenance": {
+    "source_file": "Weekend_Timeline_2026-10-10_RLSE0012710_REVIEW_DRAFT_R02(3).xlsx",
+    "role": "Read-only extracted metadata from supplied generated v0.40.3 review draft. This is not a raw or complete ServiceNow export.",
+    "unavailable_fields": [
+      "sys_id",
+      "raw ServiceNow field names",
+      "complete source payload",
+      "authoritative planned execution duration",
+      "full original release relationship payload"
+    ],
+    "caveats": [
+      "Classifications/confidences/automation results in this snapshot are observed existing output, not endorsed correct labels.",
+      "Times retain exact workbook text and lack explicit timezone suffixes.",
+      "Some raw dates/times are internally inconsistent and must not be silently repaired.",
+      "Original implementation and backout details are available only where included in generated timeline Notes."
+    ]
+  },
+  "release": {
+    "Source identifier": "RLSE0012710",
+    "Source mode": "Confirmed on-cycle release",
+    "Saturday date": "2026-10-10",
+    "Timeline window": "2026-10-10 21:30:00 \u2014 2026-10-11 06:00:00",
+    "Freeze deadline": "2026-10-07T14:00:00-04:00",
+    "Expected change count": "Not provided",
+    "Returned change count": "9",
+    "Included changes": "9",
+    "Automatically placed": "9",
+    "Automatically grouped": "0",
+    "Placement review": "0",
+    "ServiceNow attention flags": "9",
+    "Reviewer excluded": "0",
+    "Final timeline rows": "70",
+    "Profile": "ipl_architect_mode2_mode1",
+    "Draft revision": "2",
+    "Generated at": "2026-10-28T08:20:17+00:00"
+  },
+  "run_summary": {
+    "applicationVersion": "0.40.3",
+    "runId": "20261028_041931_456208_RLSE0012710_JKQoh52G-QSVqN-7",
+    "releaseNumber": "RLSE0012710",
+    "weekendDate": "2026-10-10",
+    "sourceMode": "release",
+    "intakeWindow": "{}",
+    "freezeDeadline": "2026-10-07T14:00:00-04:00",
+    "profileName": "ipl_architect_mode2_mode1",
+    "policyVersion": "2026.10.2",
+    "draftRevision": "2",
+    "includedChanges": "9",
+    "timelineRows": "70",
+    "blockingIssues": "0",
+    "warnings": "1",
+    "generatedAt": "2026-10-28T08:20:17+00:00",
+    "sourceInstance": "https://atpco.service-now.com",
+    "timelineContentSha256": "31d45a18f9b91d8ba55ba344884c65954c3f9b97a1171d90f28831db013ed9ed",
+    "artifactSha256": "Stored after finalization in history and finalization_manifest.json"
+  },
+  "changes": [
+    {
+      "number": "CHG0045811",
+      "source_table": "change_request",
+      "target_ci": "Information",
+      "summary": "Scheduled Maintenance on Ensono Shared Network Platform at Kings Mountain Data Center (11:00 PM EDT on Oct 10 - 6:00 AM EDT on Oct 11)",
+      "owning_team": "Release Management",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 06:00:00",
+      "readiness": {
+        "Source record": "CHG0045811",
+        "Source table": "change_request",
+        "Target CI": "Information",
+        "Summary": "Scheduled Maintenance on Ensono Shared Network Platform at Kings Mountain Data Center (11:00 PM EDT on Oct 10 - 6:00 AM EDT on Oct 11)",
+        "Owning team": "Release Management",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 06:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "INFRASTRUCTURE_MAINTENANCE",
+        "Confidence": "0.76",
+        "Placement review": "No",
+        "ServiceNow attention": "implementation_plan, dependencies, approval",
+        "Freeze information": "Historical Freeze Evidence Unavailable",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Implementation plan, Dependencies, Approval. Historical freeze evidence was not available from the readable ServiceNow fields."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0045811",
+          "Source table": "change_request",
+          "Target CI": "Information",
+          "Summary": "Scheduled Maintenance on Ensono Shared Network Platform at Kings Mountain Data Center (11:00 PM EDT on Oct 10 - 6:00 AM EDT on Oct 11)",
+          "Automation result": "auto_placed",
+          "Attention flags": "implementation_plan, dependencies, approval",
+          "Suggested anchor": "INFRASTRUCTURE_MAINTENANCE",
+          "Confidence": "0.76",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0045811",
+          "Target CI": "Information",
+          "Suggested anchor": "INFRASTRUCTURE_MAINTENANCE",
+          "Representation": "individual",
+          "Target row": "CHANGE_CHG0045811",
+          "Automation result": "auto_placed",
+          "Confidence": "0.76",
+          "Review required": "No",
+          "Rule": "INFRASTRUCTURE",
+          "Source delta": "initial",
+          "Reason": "Network or infrastructure maintenance during the outage"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "43",
+          "Anchor": "INFRASTRUCTURE_MAINTENANCE_CHG0045811",
+          "Source type": "change",
+          "Source references": "CHG0045811",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 45,
+          "id": "43",
+          "start_raw": "9:30 PM",
+          "finish_raw": "6:00 AM",
+          "duration_raw": "510 mins",
+          "task_name": "Scheduled Maintenance on Ensono Shared Network Platform at Kings Mountain Data Center (11:00 PM EDT on Oct 10 - 6:00 AM EDT on Oct 11) (CHG0045811)",
+          "group": "Release Management",
+          "pred_raw": "16,17",
+          "notes_raw": "Source: CHG0045811"
+        }
+      ]
+    },
+    {
+      "number": "CHG0045854",
+      "source_table": "change_request",
+      "target_ci": "DDS AFT",
+      "summary": "Deploy DDS AFT to Prod (BR-2059: New Seat Map Standard - introduce the Airline Seat Characteristic Answer Table)",
+      "owning_team": "OCC Operational Control Center",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 06:00:00",
+      "readiness": {
+        "Source record": "CHG0045854",
+        "Source table": "change_request",
+        "Target CI": "DDS AFT",
+        "Summary": "Deploy DDS AFT to Prod (BR-2059: New Seat Map Standard - introduce the Airline Seat Characteristic Answer Table)",
+        "Owning team": "OCC Operational Control Center",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 06:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "PROD_DB_CHANGE",
+        "Confidence": "0.96",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0045854",
+          "Source table": "change_request",
+          "Target CI": "DDS AFT",
+          "Summary": "Deploy DDS AFT to Prod (BR-2059: New Seat Map Standard - introduce the Airline Seat Characteristic Answer Table)",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Confidence": "0.96",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0045854",
+          "Target CI": "DDS AFT",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "PROFILE_PROD_DB_CHANGE_1_20",
+          "Automation result": "auto_placed",
+          "Confidence": "0.96",
+          "Review required": "No",
+          "Rule": "PROD_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Production database work after DBAPC backup"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "20",
+          "Anchor": "PROD_DB_CHANGE_1",
+          "Source type": "change",
+          "Source references": "CHG0045854",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 22,
+          "id": "20",
+          "start_raw": "9:30 PM",
+          "finish_raw": "6:00 AM",
+          "duration_raw": "510 mins",
+          "task_name": "Deploy DDS AFT to Prod (BR-2059: New Seat Map Standard - introduce the Airline Seat Characteristic Answer Table) (CHG0045854)",
+          "group": "OCC Operational Control Center",
+          "pred_raw": "18",
+          "notes_raw": "Which Environment will this be deployed to?: PROD\n\nWhen is the date/time/duration for PROD? : 2026-10-10 18:08:40\n\n\n\nWhat is the feature branch, tag, or baseline to build from?: release/AFT.02.03\n\nBaseline? Distribution_AFT_Release.02.03.0_int_261002_b47189\n\n\n\nWhat is the Repository?: https://atphg.atpco.org/AFT_DDS\n\n\n\nAre there any Database Changes?: No\n\nAre there any Property File Changes?: No\nBackout: What is the back-out plan (Snapshot Version)? : DistributionAFT.01.18.8.0_int_201208_b68192\nSource: CHG0045854"
+        }
+      ]
+    },
+    {
+      "number": "CHG0045939",
+      "source_table": "change_request",
+      "target_ci": "Distribution Online",
+      "summary": "Deploy DDS Online to PROD and RTST (Fix WU List grid focusing issue caused by Chrome Migration)",
+      "owning_team": "OCC Operational Control Center",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 06:00:00",
+      "readiness": {
+        "Source record": "CHG0045939",
+        "Source table": "change_request",
+        "Target CI": "Distribution Online",
+        "Summary": "Deploy DDS Online to PROD and RTST (Fix WU List grid focusing issue caused by Chrome Migration)",
+        "Owning team": "OCC Operational Control Center",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 06:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "PROD_DB_CHANGE",
+        "Confidence": "0.96",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0045939",
+          "Source table": "change_request",
+          "Target CI": "Distribution Online",
+          "Summary": "Deploy DDS Online to PROD and RTST (Fix WU List grid focusing issue caused by Chrome Migration)",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Confidence": "0.96",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0045939",
+          "Target CI": "Distribution Online",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "PROFILE_PROD_DB_CHANGE_2_21",
+          "Automation result": "auto_placed",
+          "Confidence": "0.96",
+          "Review required": "No",
+          "Rule": "PROD_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Production database work after DBAPC backup"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "21",
+          "Anchor": "PROD_DB_CHANGE_2",
+          "Source type": "change",
+          "Source references": "CHG0045939",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 23,
+          "id": "21",
+          "start_raw": "9:30 PM",
+          "finish_raw": "6:00 AM",
+          "duration_raw": "510 mins",
+          "task_name": "Deploy DDS Online to PROD and RTST (Fix WU List grid focusing issue caused by Chrome Migration) (CHG0045939)",
+          "group": "OCC Operational Control Center",
+          "pred_raw": "18",
+          "notes_raw": "Which Environment will this be deployed to?: PROD, RTST\n\nWhen is the date/time/duration for RTST? : 2026-10-10 15:47:50\n\nWhen is the date/time/duration for PROD? : 2026-10-10 15:47:41\n\n\n\nAre there any DDS Common changes? If yes, please provide the information.: No\n\n\n\nIs the baseline for DDS Common the same as in UTST and Production environments? If no, please provide the details.: Yes\n\n\n\nWhat is the feature branch, tag, or baseline to build from?:  Distribution_Online_Release.1.5.0.0_int_260922_b47004 \n\n\n\nWhat is the Repository?: https://atphg.atpco.org/hgrepos/Distribution_Online_MASTER\n\n\n\nWhat is the Release Branch/Number?: 1.5.0.0\n\n\n\nWhat are the application dependencies or deployment order (if applicable)?: None\n\nAre there any Database Changes?: No\n\nAre there any Property File Changes?: No\nBackout: What is the back-out plan (Snapshot Version)? : Distribution_Online_Release.1.2.4.8_int_260430_b43021\nSource: CHG0045939"
+        }
+      ]
+    },
+    {
+      "number": "CHG0045941",
+      "source_table": "change_request",
+      "target_ci": "",
+      "summary": "Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in DB2P",
+      "owning_team": "Ensono Mainframe DB2 Logical",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 06:00:00",
+      "readiness": {
+        "Source record": "CHG0045941",
+        "Source table": "change_request",
+        "Target CI": "",
+        "Summary": "Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in DB2P",
+        "Owning team": "Ensono Mainframe DB2 Logical",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 06:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "PROD_DB_CHANGE",
+        "Confidence": "0.96",
+        "Placement review": "No",
+        "ServiceNow attention": "implementation_plan, backout_plan, dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Implementation plan, Backout plan, Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0045941",
+          "Source table": "change_request",
+          "Target CI": "",
+          "Summary": "Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in DB2P",
+          "Automation result": "auto_placed",
+          "Attention flags": "implementation_plan, backout_plan, dependencies",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Confidence": "0.96",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0045941",
+          "Target CI": "",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "CHANGE_CHG0045941",
+          "Automation result": "auto_placed",
+          "Confidence": "0.96",
+          "Review required": "No",
+          "Rule": "PROD_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Production database work after DBAPC backup"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "44",
+          "Anchor": "PROD_DB_CHANGE_EXTRA_CHG0045941",
+          "Source type": "change",
+          "Source references": "CHG0045941",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 46,
+          "id": "44",
+          "start_raw": "9:30 PM",
+          "finish_raw": "6:00 AM",
+          "duration_raw": "510 mins",
+          "task_name": "Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in DB2P (CHG0045941)",
+          "group": "Ensono Mainframe DB2 Logical",
+          "pred_raw": "18",
+          "notes_raw": "Source: CHG0045941"
+        }
+      ]
+    },
+    {
+      "number": "CHG0045976",
+      "source_table": "change_request",
+      "target_ci": "RACF User Management API",
+      "summary": "UMS RACF APIs - 24x7 cluster migration- [Mode1 in Prod]",
+      "owning_team": "OCC Operational Control Center",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 06:00:00",
+      "readiness": {
+        "Source record": "CHG0045976",
+        "Source table": "change_request",
+        "Target CI": "RACF User Management API",
+        "Summary": "UMS RACF APIs - 24x7 cluster migration- [Mode1 in Prod]",
+        "Owning team": "OCC Operational Control Center",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 06:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "PROD_DB_CHANGE",
+        "Confidence": "0.96",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0045976",
+          "Source table": "change_request",
+          "Target CI": "RACF User Management API",
+          "Summary": "UMS RACF APIs - 24x7 cluster migration- [Mode1 in Prod]",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Confidence": "0.96",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0045976",
+          "Target CI": "RACF User Management API",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "CHANGE_CHG0045976",
+          "Automation result": "auto_placed",
+          "Confidence": "0.96",
+          "Review required": "No",
+          "Rule": "PROD_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Production database work after DBAPC backup"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "45",
+          "Anchor": "PROD_DB_CHANGE_EXTRA_CHG0045976",
+          "Source type": "change",
+          "Source references": "CHG0045976",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 47,
+          "id": "45",
+          "start_raw": "9:30 PM",
+          "finish_raw": "6:00 AM",
+          "duration_raw": "510 mins",
+          "task_name": "UMS RACF APIs - 24x7 cluster migration- [Mode1 in Prod] (CHG0045976)",
+          "group": "OCC Operational Control Center",
+          "pred_raw": "18",
+          "notes_raw": "Which Environment will this be deployed to?: PROD\n\nWhen is the date/time/duration for PROD? : 2026-10-10 17:14:30\n\n\n\nWhat is the feature branch, tag, or baseline to build from?: UserManagement_Release.1.00.015-RELEASE_int_261001_b47168\n\n\n\nWhat is the Repository?: https://atphg.atpco.org/hgrepos/UserManagement_MASTER\n\n\n\nWhat is the Release Branch/Number?: 1.00.015-RELEASE\n\n\n\nAre there any Database Changes?: No\n\nAre there any Property File Changes?: Yes\nSource: CHG0045976"
+        }
+      ]
+    },
+    {
+      "number": "CHG0045979",
+      "source_table": "change_request",
+      "target_ci": "",
+      "summary": "Oct'26 || ATPCO Airline Tariff Publishing Co || Manual Patching || ALPHA-QTR-M1-2SAT || Foreman || EST",
+      "owning_team": "Ensono MMC",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-10 20:00:00",
+      "readiness": {
+        "Source record": "CHG0045979",
+        "Source table": "change_request",
+        "Target CI": "",
+        "Summary": "Oct'26 || ATPCO Airline Tariff Publishing Co || Manual Patching || ALPHA-QTR-M1-2SAT || Foreman || EST",
+        "Owning team": "Ensono MMC",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-10 20:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "MAINFRAME_MAINTENANCE",
+        "Confidence": "0.78",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0045979",
+          "Source table": "change_request",
+          "Target CI": "",
+          "Summary": "Oct'26 || ATPCO Airline Tariff Publishing Co || Manual Patching || ALPHA-QTR-M1-2SAT || Foreman || EST",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "MAINFRAME_MAINTENANCE",
+          "Confidence": "0.78",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0045979",
+          "Target CI": "",
+          "Suggested anchor": "MAINFRAME_MAINTENANCE",
+          "Representation": "individual",
+          "Target row": "CHANGE_CHG0045979",
+          "Automation result": "auto_placed",
+          "Confidence": "0.78",
+          "Review required": "No",
+          "Rule": "MAINFRAME_MAINTENANCE",
+          "Source delta": "initial",
+          "Reason": "Mainframe/security maintenance during the outage"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "46",
+          "Anchor": "MAINFRAME_MAINTENANCE_CHG0045979",
+          "Source type": "change",
+          "Source references": "CHG0045979",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 48,
+          "id": "46",
+          "start_raw": "9:30 PM",
+          "finish_raw": "8:00 PM",
+          "duration_raw": "1350 mins",
+          "task_name": "Oct'26 || ATPCO Airline Tariff Publishing Co || Manual Patching || ALPHA-QTR-M1-2SAT || Foreman || EST (CHG0045979)",
+          "group": "Ensono MMC",
+          "pred_raw": "18,25",
+          "notes_raw": "Instructions: Patching is done through Foreman tool.\n\n1. Login to Foreman Portal with Foreman Credentials --> https://ens00fm01moa1\n\n2. Select the servers and select Action as Schedule Remote Job.\n\n3. Use Patch & Reboot as Job Category and Template for Patching and Rebooting the server.\n\n4. Use a pre-patch script and execute the job or can be scheduled for further date.\n\n\nPre-Change Checks: 1. Ensure no client major incidents.\n\n2. Output of basic commands.\n\n3. Connectivity of server.\n\n4. Take Snapshots (if mandate)\n\n5. Run pre-checks script and save the output for future reference\n\n\nPost-Change Checks: Verify if all patches are applied to listed CI's in RFC.\n\n\tCheck output of below commands before handover.\n\n\tUptime\n\n\tUname -r\n\n\n\nVerify:\n\nuname \u2013r\n\ncat /etc/*release\n\nmount \u2013a (if any NFS filesystem is not mounted after reboot)\n\ndf -hPT\n\nDate and time\n\nValidate database/application functionality from client (Yes/No)\n\nIf Yes: Mention the details in Client Testing tab.\nSource: CHG0045979"
+        }
+      ]
+    },
+    {
+      "number": "CHG0046000",
+      "source_table": "change_request",
+      "target_ci": "Directory Service",
+      "summary": "Migrate dirliterestear to Portal cluster and stop the instance in SER cluster (PROD/RTST)",
+      "owning_team": "OCC Operational Control Center",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 06:00:00",
+      "readiness": {
+        "Source record": "CHG0046000",
+        "Source table": "change_request",
+        "Target CI": "Directory Service",
+        "Summary": "Migrate dirliterestear to Portal cluster and stop the instance in SER cluster (PROD/RTST)",
+        "Owning team": "OCC Operational Control Center",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 06:00:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "PROD_DB_CHANGE",
+        "Confidence": "0.96",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0046000",
+          "Source table": "change_request",
+          "Target CI": "Directory Service",
+          "Summary": "Migrate dirliterestear to Portal cluster and stop the instance in SER cluster (PROD/RTST)",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Confidence": "0.96",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0046000",
+          "Target CI": "Directory Service",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "CHANGE_CHG0046000",
+          "Automation result": "auto_placed",
+          "Confidence": "0.96",
+          "Review required": "No",
+          "Rule": "PROD_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Production database work after DBAPC backup"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "47",
+          "Anchor": "PROD_DB_CHANGE_EXTRA_CHG0046000",
+          "Source type": "change",
+          "Source references": "CHG0046000",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 49,
+          "id": "47",
+          "start_raw": "9:30 PM",
+          "finish_raw": "6:00 AM",
+          "duration_raw": "510 mins",
+          "task_name": "Migrate dirliterestear to Portal cluster and stop the instance in SER cluster (PROD/RTST) (CHG0046000)",
+          "group": "OCC Operational Control Center",
+          "pred_raw": "18",
+          "notes_raw": "Which Environment will this be deployed to?: PROD/RTST\n\n\n\nWhen is the date/time/duration for PROD? : 2026-10-10 23:12:22\n\n\n\nWhat is the feature branch, tag, or baseline to build from?: FW_DirectoryLiteRest_Release.1.98.650-RELEASE_int_250319_b33601\n\n\n\nWhat is the Repository?: https://atphg.atpco.org/DirectoryLite\n\n\n\nWhat is the Release Branch/Number?: 1.98.650-RELEASE\n\n\n\nAre there any Database Changes?: No\n\nAre there any Property File Changes?: No\nSource: CHG0046000"
+        }
+      ]
+    },
+    {
+      "number": "CHG0046010",
+      "source_table": "change_request",
+      "target_ci": "",
+      "summary": "Update Production and DR F5 iRules to Force HTTPS for Gold/GTST and USP/UTST FareManager Hosts",
+      "owning_team": "Ensono Firewalls/F5/Routers/Switches",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-11 04:00:24",
+      "readiness": {
+        "Source record": "CHG0046010",
+        "Source table": "change_request",
+        "Target CI": "",
+        "Summary": "Update Production and DR F5 iRules to Force HTTPS for Gold/GTST and USP/UTST FareManager Hosts",
+        "Owning team": "Ensono Firewalls/F5/Routers/Switches",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-11 04:00:24",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "RTST_DB_CHANGE",
+        "Confidence": "0.9",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0046010",
+          "Source table": "change_request",
+          "Target CI": "",
+          "Summary": "Update Production and DR F5 iRules to Force HTTPS for Gold/GTST and USP/UTST FareManager Hosts",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "RTST_DB_CHANGE",
+          "Confidence": "0.9",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0046010",
+          "Target CI": "",
+          "Suggested anchor": "RTST_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "PROFILE_RTST_DEPLOYMENT_7",
+          "Automation result": "auto_placed",
+          "Confidence": "0.9",
+          "Review required": "No",
+          "Rule": "RTST_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Non-production database work"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "7",
+          "Anchor": "RTST_DEPLOYMENT",
+          "Source type": "change_support",
+          "Source references": "CHG0046010",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 9,
+          "id": "7",
+          "start_raw": "5:30 PM",
+          "finish_raw": "5:35 PM",
+          "duration_raw": "5 mins",
+          "task_name": "RTST Deployment",
+          "group": "",
+          "pred_raw": "",
+          "notes_raw": ""
+        }
+      ]
+    },
+    {
+      "number": "CHG0046012",
+      "source_table": "change_request",
+      "target_ci": "",
+      "summary": "ATPCO: LPAR(MVSA) SUBSYSTEM(DBP0) D=Y: Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in production",
+      "owning_team": "Ensono Mainframe DB2 Logical",
+      "planned_start_raw": "2026-10-10 21:30:00",
+      "planned_end_raw": "2026-10-12 17:30:00",
+      "readiness": {
+        "Source record": "CHG0046012",
+        "Source table": "change_request",
+        "Target CI": "",
+        "Summary": "ATPCO: LPAR(MVSA) SUBSYSTEM(DBP0) D=Y: Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in production",
+        "Owning team": "Ensono Mainframe DB2 Logical",
+        "Planned start": "2026-10-10 21:30:00",
+        "Planned end": "2026-10-12 17:30:00",
+        "Release membership": "Confirmed release member",
+        "Working draft": "Included",
+        "Automation result": "Auto Placed",
+        "Suggested anchor": "PROD_DB_CHANGE",
+        "Confidence": "0.96",
+        "Placement review": "No",
+        "ServiceNow attention": "dependencies",
+        "Freeze information": "Explicit Readiness After Freeze",
+        "Explanation": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze."
+      },
+      "candidate_review": [
+        {
+          "Source record": "CHG0046012",
+          "Source table": "change_request",
+          "Target CI": "",
+          "Summary": "ATPCO: LPAR(MVSA) SUBSYSTEM(DBP0) D=Y: Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in production",
+          "Automation result": "auto_placed",
+          "Attention flags": "dependencies",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Confidence": "0.96",
+          "Review status": "pending",
+          "Reviewer comment": ""
+        }
+      ],
+      "change_mapping": [
+        {
+          "Source record": "CHG0046012",
+          "Target CI": "",
+          "Suggested anchor": "PROD_DB_CHANGE",
+          "Representation": "individual",
+          "Target row": "CHANGE_CHG0046012",
+          "Automation result": "auto_placed",
+          "Confidence": "0.96",
+          "Review required": "No",
+          "Rule": "PROD_DATABASE",
+          "Source delta": "initial",
+          "Reason": "Production database work after DBAPC backup"
+        }
+      ],
+      "source_coverage": [
+        {
+          "Timeline row": "48",
+          "Anchor": "PROD_DB_CHANGE_EXTRA_CHG0046012",
+          "Source type": "change",
+          "Source references": "CHG0046012",
+          "Live source pulled": "Yes",
+          "Context matched": "Yes",
+          "Live source verified": "Yes",
+          "Verification status": "Verified",
+          "Notes": ""
+        }
+      ],
+      "timeline_representations": [
+        {
+          "excel_row": 50,
+          "id": "48",
+          "start_raw": "9:30 PM",
+          "finish_raw": "5:30 PM",
+          "duration_raw": "1200 mins",
+          "task_name": "ATPCO: LPAR(MVSA) SUBSYSTEM(DBP0) D=Y: Copy data from EATEN_USCA_FARE to EATEN_USCA_FARE_AUDT in production (CHG0046012)",
+          "group": "Ensono Mainframe DB2 Logical",
+          "pred_raw": "18",
+          "notes_raw": "Instructions: Implementation: Job is available in \n\n         APL.PROD. OVERLIB(C5219934)\n\n\n\nATPCO Operations will run the job APL.PROD.OVERLIB(C5219934) in DBP0 on Saturday October 10, 2026 at 7:00 PM ET using the CTMDBAP owner/user-ID after the successful completion of DBP0/PROD backup jobs DBAPC@@@ and DBAPC@@1\n\n\n\n1. Take the unload of EATEN_USCA_FARE\n\n2. Load replace the table EATEN_USCA_FARE_AUDT with the unload taken in above step\nPre-Change Checks: Before implementing this change in DBP0 environment below checks are mandatory.\n\n1. DB2 subsytems DBP0 is up and running fine.\n\n2. Table - EATEN_USCA_FARE must be available to perform the unload\n\n3. Database and tablespace must be in RW status.\n\n     -DIS DB(DB_NAME ) TS(TS_NAME)\nPost-Change Checks: After change is executed successfully need to verify below steps using the BMC catalog manager using the HDDL command.\n\n1. Tablespace must be in RW status.\n\n2. Count of records in EATEN_USCA_FARE_AUDT should be same as EATEN_USCA_FARE\nSource: CHG0046012"
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "Issue ID": "issue_POPXYSteAJ1oieC5",
+      "Severity": "warning",
+      "Code": "RELEASE_COUNT_NOT_PROVIDED",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "The related Change Requests were loaded directly, but the release record did not expose an authoritative expected count.",
+      "Recommended action": "Review the complete release scope and acknowledge this warning before finalization.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_JE_abybv0SYnyLUp",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Implementation plan, Dependencies, Approval. Historical freeze evidence was not available from the readable ServiceNow fields.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_B6nwB-6TbrQ4yyOb",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_Y_QrTh1oABzTM6F1",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_p8h0TAcyVA2xUvHR",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Implementation plan, Backout plan, Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_dJDSAasnelm6AT2O",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_ku4-Jnx3PY0Q4pj8",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_YpFXbVK5ly_uwrWu",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_cEgcQPLfK63kYopB",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    },
+    {
+      "Issue ID": "issue_sInTQ100g1a5PPD1",
+      "Severity": "information",
+      "Code": "SERVICENOW_ATTENTION_FLAG",
+      "Affected row": "",
+      "Source ticket": "",
+      "Description": "Included from the confirmed release. Review these ServiceNow fields: Dependencies. Available readiness evidence is after the Wednesday freeze.",
+      "Recommended action": "Review the source record as needed; the release-member change remains represented in the working draft.",
+      "Status": "open",
+      "Resolution": "",
+      "Reviewer": "",
+      "Reviewed at": ""
+    }
+  ]
+}

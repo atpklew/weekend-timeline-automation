@@ -1,0 +1,190 @@
+{
+  "release_table": "rm_release",
+  "release_number_field": "number",
+  "release_type_fields": [
+    "type",
+    "u_type",
+    "u_release_type"
+  ],
+  "release_start_fields": [
+    "planned_start_date",
+    "start_date",
+    "planned_start",
+    "u_planned_start",
+    "planned_start_datetime",
+    "planned_start_date_time",
+    "u_start_date",
+    "u_release_start",
+    "u_release_start_date",
+    "start"
+  ],
+  "release_end_fields": [
+    "planned_end_date",
+    "end_date",
+    "planned_end",
+    "u_planned_end",
+    "planned_end_datetime",
+    "planned_end_date_time",
+    "u_end_date",
+    "u_release_end",
+    "u_release_end_date",
+    "end"
+  ],
+  "release_state_fields": [
+    "state",
+    "u_state"
+  ],
+  "release_expected_count_fields": [
+    "u_change_count",
+    "change_count",
+    "u_confirmed_change_count"
+  ],
+  "change_table": "change_request",
+  "change_release_field": "u_confirmed_release",
+  "change_number_field": "number",
+  "on_cycle_values": [
+    "on-cycle",
+    "on cycle",
+    "on_cycle",
+    "oncycle"
+  ],
+  "off_cycle_values": [
+    "off-cycle",
+    "off cycle",
+    "off_cycle",
+    "offcycle"
+  ],
+  "change_field_candidates": {
+    "target_ci": [
+      "cmdb_ci",
+      "business_service",
+      "service_offering"
+    ],
+    "subtype": [
+      "u_subtype",
+      "subcategory",
+      "category"
+    ],
+    "assignment_group": [
+      "assignment_group",
+      "u_assignment_group"
+    ],
+    "planned_start": [
+      "start_date",
+      "planned_start_date",
+      "work_start",
+      "u_planned_start"
+    ],
+    "planned_end": [
+      "end_date",
+      "planned_end_date",
+      "work_end",
+      "u_planned_end"
+    ],
+    "implementation_plan": [
+      "implementation_plan",
+      "u_implementation_plan"
+    ],
+    "backout_plan": [
+      "backout_plan",
+      "u_backout_plan"
+    ],
+    "test_plan": [
+      "test_plan",
+      "u_test_plan"
+    ],
+    "dependencies": [
+      "u_dependencies",
+      "dependencies",
+      "u_predecessors",
+      "u_dependency_details"
+    ],
+    "approval": [
+      "approval",
+      "u_approval"
+    ],
+    "emergency_justification": [
+      "u_emergency_justification",
+      "emergency_justification",
+      "justification"
+    ],
+    "director_approval": [
+      "u_director_approval",
+      "director_approval"
+    ],
+    "rm_approval": [
+      "u_release_management_approval",
+      "u_rm_approval",
+      "release_management_approval"
+    ],
+    "tier1_confirmation": [
+      "u_tier1_sequence_confirmation",
+      "u_tier_1_confirmation",
+      "tier1_sequence_confirmation"
+    ],
+    "risk_impact": [
+      "risk_impact_analysis",
+      "u_risk_impact",
+      "risk_and_impact_analysis"
+    ],
+    "requested_by": [
+      "requested_by",
+      "opened_by",
+      "caller_id"
+    ],
+    "assigned_to": [
+      "assigned_to"
+    ],
+    "platform": [
+      "u_platform",
+      "platform"
+    ],
+    "fsr_required": [
+      "u_fsr_required",
+      "fsr_required"
+    ],
+    "environment": [
+      "u_environment",
+      "environment",
+      "u_environments",
+      "environment_spr"
+    ],
+    "deployment_instructions": [
+      "u_deployment_instructions",
+      "deployment_instructions",
+      "u_deployment_plan"
+    ],
+    "justification": [
+      "justification",
+      "u_justification"
+    ],
+    "risk": [
+      "risk",
+      "u_risk"
+    ],
+    "impact": [
+      "impact",
+      "u_impact"
+    ],
+    "conflict_status": [
+      "conflict_status",
+      "u_conflict_status"
+    ],
+    "conflict_last_run": [
+      "conflict_last_run",
+      "u_conflict_last_run"
+    ],
+    "readiness_completed_at": [
+      "u_readiness_completed_at",
+      "u_readiness_complete_at",
+      "readiness_completed_at",
+      "u_production_readiness_completed_at"
+    ],
+    "approval_completed_at": [
+      "u_approval_completed_at",
+      "approval_completed_at",
+      "u_final_approval_completed_at",
+      "approval_set"
+    ]
+  }
+}
